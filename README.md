@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0004-median-of-two-sorted-arrays](https://github.com/RidhiSharma11/leetcode-solutions/tree/master/0004-median-of-two-sorted-arrays) |
 | [0015-3sum](https://github.com/RidhiSharma11/leetcode-solutions/tree/master/0015-3sum) |
 | [0027-remove-element](https://github.com/RidhiSharma11/leetcode-solutions/tree/master/0027-remove-element) |
+| [0031-next-permutation](https://github.com/RidhiSharma11/leetcode-solutions/tree/master/0031-next-permutation) |
 | [0037-sudoku-solver](https://github.com/RidhiSharma11/leetcode-solutions/tree/master/0037-sudoku-solver) |
 | [0039-combination-sum](https://github.com/RidhiSharma11/leetcode-solutions/tree/master/0039-combination-sum) |
 | [0040-combination-sum-ii](https://github.com/RidhiSharma11/leetcode-solutions/tree/master/0040-combination-sum-ii) |
@@ -86,6 +87,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0015-3sum](https://github.com/RidhiSharma11/leetcode-solutions/tree/master/0015-3sum) |
 | [0027-remove-element](https://github.com/RidhiSharma11/leetcode-solutions/tree/master/0027-remove-element) |
+| [0031-next-permutation](https://github.com/RidhiSharma11/leetcode-solutions/tree/master/0031-next-permutation) |
 | [0042-trapping-rain-water](https://github.com/RidhiSharma11/leetcode-solutions/tree/master/0042-trapping-rain-water) |
 | [0075-sort-colors](https://github.com/RidhiSharma11/leetcode-solutions/tree/master/0075-sort-colors) |
 | [0283-move-zeroes](https://github.com/RidhiSharma11/leetcode-solutions/tree/master/0283-move-zeroes) |
